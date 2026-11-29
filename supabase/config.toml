@@ -1,0 +1,8 @@
+# Minimal Supabase CLI config, used only to deploy the two Edge Functions.
+project_id = "vyg-os"
+
+[functions.scan]
+verify_jwt = true
+
+[functions.admin-users]
+verify_jwt = true
